@@ -13,15 +13,6 @@ const oniguruma = require('vscode-oniguruma');
 const SYN = process.env.SYN || path.join(__dirname, '..', 'syntaxes');
 const files = {
   'source.vtx': 'vertex.tmLanguage.json',
-  'source.vtx.interface': 'vertex-interface.tmLanguage.json',
-  'source.vtx.underscore-label': 'vertex-underscore-label.tmLanguage.json',
-  'source.vtx.vsx': 'vertex-vsx.tmLanguage.json',
-  'source.vtx.vsx.markup': 'vertex-vsx-markup.tmLanguage.json',
-  'source.vss': 'vertex-vss.tmLanguage.json',
-  'source.vtxir': 'vertex-ir.tmLanguage.json',
-  'source.vtx.mod': 'vertex-mod.tmLanguage.json',
-  'source.vtx.work': 'vertex-work.tmLanguage.json',
-  'source.vtx.sum': 'vertex-sum.tmLanguage.json',
 };
 
 const wasm = fs.readFileSync(require.resolve('vscode-oniguruma/release/onig.wasm')).buffer;
@@ -30,21 +21,11 @@ const onigLib = oniguruma.loadWASM(wasm).then(() => ({
   createOnigString: (s) => new oniguruma.OnigString(s),
 }));
 // The injections package.json declares, by the grammar they go into.
-const injections = {
-  'source.vtx': ['source.vtx.underscore-label'],
-  'source.vtx.vsx': ['source.vtx.vsx.markup', 'source.vtx.underscore-label'],
-};
+const injections = {};
 const registry = new vsctm.Registry({
   onigLib,
   getInjections: (scope) => injections[scope],
   loadGrammar: async (scope) => {
-    // VS Code's own CSS grammar, which .vss delegates its body to, where
-    // VS Code is installed (CSS_GRAMMAR overrides where to find it).
-    if (scope === 'source.css') {
-      const css = process.env.CSS_GRAMMAR ||
-        '/Applications/Visual Studio Code.app/Contents/Resources/app/extensions/css/syntaxes/css.tmLanguage.json';
-      return fs.existsSync(css) ? vsctm.parseRawGrammar(fs.readFileSync(css, 'utf8'), css) : null;
-    }
     const f = files[scope];
     if (!f) return null;
     const p = path.join(SYN, f);

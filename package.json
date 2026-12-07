@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/package",
   "name": "vscode-vertex",
   "displayName": "Vertex Language Support",
-  "description": "Syntax highlighting for the Vertex toolchain: .vs source, .vsx markup, .vss styles, .vinterface interfaces, .vir Vertex IR, and vs.mod, vs.work and vs.sum",
-  "version": "6.0.0",
+  "description": "Syntax highlighting for Vertex .vs source files",
+  "version": "7.0.0",
   "publisher": "vertex-language",
   "license": "MIT",
   "repository": {
@@ -35,84 +35,6 @@
           ".vs"
         ],
         "configuration": "./language-configuration.json"
-      },
-      {
-        "id": "vertex-interface",
-        "aliases": [
-          "Vertex Interface",
-          "vinterface"
-        ],
-        "extensions": [
-          ".vinterface"
-        ],
-        "configuration": "./language-configuration.json"
-      },
-      {
-        "id": "vertex-vsx",
-        "aliases": [
-          "Vertex Markup",
-          "vsx"
-        ],
-        "extensions": [
-          ".vsx"
-        ],
-        "configuration": "./language-configuration-vsx.json"
-      },
-      {
-        "id": "vertex-vss",
-        "aliases": [
-          "Vertex Styles",
-          "vss"
-        ],
-        "extensions": [
-          ".vss"
-        ],
-        "configuration": "./language-configuration-vss.json"
-      },
-      {
-        "id": "vertex-ir",
-        "aliases": [
-          "Vertex IR",
-          "vertex-ir",
-          "vir"
-        ],
-        "extensions": [
-          ".vir"
-        ],
-        "configuration": "./language-configuration-ir.json"
-      },
-      {
-        "id": "vertex-mod",
-        "aliases": [
-          "Vertex Module File",
-          "vs.mod"
-        ],
-        "filenames": [
-          "vs.mod"
-        ],
-        "configuration": "./language-configuration-mod.json"
-      },
-      {
-        "id": "vertex-work",
-        "aliases": [
-          "Vertex Workspace File",
-          "vs.work"
-        ],
-        "filenames": [
-          "vs.work"
-        ],
-        "configuration": "./language-configuration-mod.json"
-      },
-      {
-        "id": "vertex-sum",
-        "aliases": [
-          "Vertex Checksum File",
-          "vs.sum"
-        ],
-        "filenames": [
-          "vs.sum"
-        ],
-        "configuration": "./language-configuration-sum.json"
       }
     ],
     "grammars": [
@@ -122,79 +44,13 @@
         "path": "./syntaxes/vertex.tmLanguage.json"
       },
       {
-        "language": "vertex-interface",
-        "scopeName": "source.vtx.interface",
-        "path": "./syntaxes/vertex-interface.tmLanguage.json"
-      },
-      {
-        "scopeName": "source.vtx.underscore-label",
-        "path": "./syntaxes/vertex-underscore-label.tmLanguage.json",
-        "injectTo": [
-          "source.vtx",
-          "source.vtx.vsx"
-        ]
-      },
-      {
-        "language": "vertex-vsx",
-        "scopeName": "source.vtx.vsx",
-        "path": "./syntaxes/vertex-vsx.tmLanguage.json",
-        "embeddedLanguages": {
-          "meta.embedded.expression.vsx": "vertex-vsx"
-        }
-      },
-      {
-        "scopeName": "source.vtx.vsx.markup",
-        "path": "./syntaxes/vertex-vsx-markup.tmLanguage.json",
-        "injectTo": [
-          "source.vtx.vsx",
-          "text.html.markdown"
-        ],
-        "embeddedLanguages": {
-          "meta.embedded.expression.vsx": "vertex-vsx"
-        }
-      },
-      {
-        "language": "vertex-vss",
-        "scopeName": "source.vss",
-        "path": "./syntaxes/vertex-vss.tmLanguage.json",
-        "embeddedLanguages": {
-          "source.css": "css"
-        }
-      },
-      {
-        "language": "vertex-ir",
-        "scopeName": "source.vtxir",
-        "path": "./syntaxes/vertex-ir.tmLanguage.json"
-      },
-      {
-        "language": "vertex-mod",
-        "scopeName": "source.vtx.mod",
-        "path": "./syntaxes/vertex-mod.tmLanguage.json"
-      },
-      {
-        "language": "vertex-work",
-        "scopeName": "source.vtx.work",
-        "path": "./syntaxes/vertex-work.tmLanguage.json"
-      },
-      {
-        "language": "vertex-sum",
-        "scopeName": "source.vtx.sum",
-        "path": "./syntaxes/vertex-sum.tmLanguage.json"
-      },
-      {
         "scopeName": "markdown.vertex.codeblock",
         "path": "./syntaxes/vertex-markdown-injection.tmLanguage.json",
         "injectTo": [
           "text.html.markdown"
         ],
         "embeddedLanguages": {
-          "meta.embedded.block.vertex": "vertex",
-          "meta.embedded.block.vertex-ir": "vertex-ir",
-          "meta.embedded.block.vertex-mod": "vertex-mod",
-          "meta.embedded.block.vertex-work": "vertex-work",
-          "meta.embedded.block.vertex-sum": "vertex-sum",
-          "meta.embedded.block.vertex-vsx": "vertex-vsx",
-          "meta.embedded.block.vertex-vss": "vertex-vss"
+          "meta.embedded.block.vertex": "vertex"
         }
       }
     ]
