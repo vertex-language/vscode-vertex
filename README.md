@@ -23,7 +23,8 @@ grammar with the usage guide's fourteen exceptions.
 - format placeholders in the built-ins' strings: `println("{name} {:?}", x)`, `{{`
 - strings: escapes, raw `r#"…"#`, byte `b"…"`, C `c"…"`, chars `'a'`, `b'a'`
 - numbers: decimal, hex, octal, binary, floats, suffixes (`1u8`, `2.5f32`)
-- doc comments (`///`, `//!`, `/** */`) with `` `code` ``, nested block comments
+- doc comments (`///`, `/** */`) with `` `code` ``, nested block comments; Rust's
+  `//!` and `/*!` as errors (`///` above `package` documents a package)
 - generic brackets told apart from comparisons by spacing: `Vec<T>` vs `a < b`
 - Rust keywords Vertex reserves (`fn`, `pub`, `mod`, `move`, …) as errors, as `vsc` reports them
 

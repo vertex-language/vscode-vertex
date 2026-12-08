@@ -86,7 +86,17 @@
     "comments": {
       "patterns": [
         {
-          "begin": "//[/!](?!/)",
+          "begin": "//!",
+          "end": "$",
+          "name": "comment.line.double-slash.vertex",
+          "beginCaptures": {
+            "0": {
+              "name": "invalid.illegal.inner-doc-comment.vertex"
+            }
+          }
+        },
+        {
+          "begin": "///(?!/)",
           "end": "$",
           "name": "comment.line.documentation.vertex",
           "beginCaptures": {
@@ -111,7 +121,22 @@
           }
         },
         {
-          "begin": "/\\*[*!](?![*/])",
+          "begin": "/\\*!",
+          "end": "\\*/",
+          "name": "comment.block.vertex",
+          "captures": {
+            "0": {
+              "name": "invalid.illegal.inner-doc-comment.vertex"
+            }
+          },
+          "patterns": [
+            {
+              "include": "#nested-block-comment"
+            }
+          ]
+        },
+        {
+          "begin": "/\\*\\*(?![*/])",
           "end": "\\*/",
           "name": "comment.block.documentation.vertex",
           "captures": {
