@@ -13,8 +13,8 @@
  ],
  [
   "source.vtx",
-  "package func f() {}",
-  "package",
+  "internal func f() {}",
+  "internal",
   "storage.modifier.visibility"
  ],
  [

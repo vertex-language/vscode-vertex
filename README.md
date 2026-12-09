@@ -8,7 +8,7 @@ grammar with the usage guide's fourteen exceptions.
 
 ## What's highlighted
 
-- `package main`, and `package` as a visibility (`package func`)
+- `package main`, and the visibilities `public` and `internal` (`internal func`)
 - imports: `import "fs"`, `import { HashMap as Map } from "collections"`,
   `import http, { Error } from "http"`
 - `@` attributes and their arguments (`@derive(Debug)`, `@cfg(target_os = "linux")`)

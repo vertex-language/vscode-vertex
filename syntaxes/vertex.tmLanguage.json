@@ -926,7 +926,7 @@
           "name": "keyword.control.import.vertex"
         },
         {
-          "match": "\\b(public|package)\\b",
+          "match": "\\b(public|internal)\\b",
           "name": "storage.modifier.visibility.vertex"
         },
         {
