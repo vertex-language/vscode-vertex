@@ -404,7 +404,7 @@
       ]
     },
     "format-call": {
-      "begin": "(?<![.\\p{L}\\p{N}_])(print|println|eprint|eprintln|format|panic|todo|unreachable|assert|assertEq)\\s*(\\()",
+      "begin": "(?<![.\\p{L}\\p{N}_])(print|println|eprint|eprintln|format|write|writeln|panic|todo|unreachable|assert|assertEq|assertNe|debugAssert|debugAssertEq|debugAssertNe|dbg|stringify|concat|includeStr|includeBytes|compileError)\\s*(\\()",
       "end": "\\)",
       "beginCaptures": {
         "1": {
@@ -974,7 +974,7 @@
           }
         },
         {
-          "match": "(?<![.\\p{L}\\p{N}_])(print|println|eprint|eprintln|format|panic|todo|unreachable|assert|assertEq|asm|nakedAsm|globalAsm)(?=\\s*\\()",
+          "match": "(?<![.\\p{L}\\p{N}_])(print|println|eprint|eprintln|format|write|writeln|panic|todo|unreachable|assert|assertEq|assertNe|debugAssert|debugAssertEq|debugAssertNe|dbg|stringify|concat|includeStr|includeBytes|compileError|asm|nakedAsm|globalAsm)(?=\\s*\\()",
           "name": "support.function.builtin.vertex"
         }
       ]
