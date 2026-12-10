@@ -13,6 +13,8 @@ const oniguruma = require('vscode-oniguruma');
 const SYN = process.env.SYN || path.join(__dirname, '..', 'syntaxes');
 const files = {
   'source.vtx': 'vertex.tmLanguage.json',
+  'source.vsmod': 'vsmod.tmLanguage.json',
+  'source.vssum': 'vssum.tmLanguage.json',
 };
 
 const wasm = fs.readFileSync(require.resolve('vscode-oniguruma/release/onig.wasm')).buffer;

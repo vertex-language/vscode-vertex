@@ -448,5 +448,143 @@
   "#!/usr/bin/env vsc",
   "#!/usr/bin/env vsc",
   "comment.line.shebang"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\nmodule window // comment\nversion 0.1.0\nvertex 0.1\n\nrequire objc git https://github.com/vertex-language/objc tag v0.1.0\nrequire (\n    http git https://x.dev/http branch main dir sub\n    \"@acme/log\" path ../log\n)\n\nlink System\nworkspace ./a\nbogus line\n",
+  "// Native windows.",
+  "comment.line"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\nmodule window // comment\nversion 0.1.0\nvertex 0.1\n\nrequire objc git https://github.com/vertex-language/objc tag v0.1.0\nrequire (\n    http git https://x.dev/http branch main dir sub\n    \"@acme/log\" path ../log\n)\n\nlink System\nworkspace ./a\nbogus line\n",
+  "// comment",
+  "comment.line"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\nmodule window // comment\nversion 0.1.0\nvertex 0.1\n\nrequire objc git https://github.com/vertex-language/objc tag v0.1.0\nrequire (\n    http git https://x.dev/http branch main dir sub\n    \"@acme/log\" path ../log\n)\n\nlink System\nworkspace ./a\nbogus line\n",
+  "module",
+  "keyword.other.directive"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\nmodule window // comment\nversion 0.1.0\nvertex 0.1\n\nrequire objc git https://github.com/vertex-language/objc tag v0.1.0\nrequire (\n    http git https://x.dev/http branch main dir sub\n    \"@acme/log\" path ../log\n)\n\nlink System\nworkspace ./a\nbogus line\n",
+  "window",
+  "entity.name.namespace"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\nmodule window // comment\nversion 0.1.0\nvertex 0.1\n\nrequire objc git https://github.com/vertex-language/objc tag v0.1.0\nrequire (\n    http git https://x.dev/http branch main dir sub\n    \"@acme/log\" path ../log\n)\n\nlink System\nworkspace ./a\nbogus line\n",
+  "0.1.0",
+  "constant.numeric.version"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\nmodule window // comment\nversion 0.1.0\nvertex 0.1\n\nrequire objc git https://github.com/vertex-language/objc tag v0.1.0\nrequire (\n    http git https://x.dev/http branch main dir sub\n    \"@acme/log\" path ../log\n)\n\nlink System\nworkspace ./a\nbogus line\n",
+  "objc",
+  "entity.name.namespace"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\nmodule window // comment\nversion 0.1.0\nvertex 0.1\n\nrequire objc git https://github.com/vertex-language/objc tag v0.1.0\nrequire (\n    http git https://x.dev/http branch main dir sub\n    \"@acme/log\" path ../log\n)\n\nlink System\nworkspace ./a\nbogus line\n",
+  "git",
+  "keyword.other.source"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\nmodule window // comment\nversion 0.1.0\nvertex 0.1\n\nrequire objc git https://github.com/vertex-language/objc tag v0.1.0\nrequire (\n    http git https://x.dev/http branch main dir sub\n    \"@acme/log\" path ../log\n)\n\nlink System\nworkspace ./a\nbogus line\n",
+  "https://github.com/vertex-language/objc",
+  "markup.underline.link"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\nmodule window // comment\nversion 0.1.0\nvertex 0.1\n\nrequire objc git https://github.com/vertex-language/objc tag v0.1.0\nrequire (\n    http git https://x.dev/http branch main dir sub\n    \"@acme/log\" path ../log\n)\n\nlink System\nworkspace ./a\nbogus line\n",
+  "https://github.com/vertex-language/objc",
+  "!comment"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\nmodule window // comment\nversion 0.1.0\nvertex 0.1\n\nrequire objc git https://github.com/vertex-language/objc tag v0.1.0\nrequire (\n    http git https://x.dev/http branch main dir sub\n    \"@acme/log\" path ../log\n)\n\nlink System\nworkspace ./a\nbogus line\n",
+  "tag",
+  "keyword.other.option"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\nmodule window // comment\nversion 0.1.0\nvertex 0.1\n\nrequire objc git https://github.com/vertex-language/objc tag v0.1.0\nrequire (\n    http git https://x.dev/http branch main dir sub\n    \"@acme/log\" path ../log\n)\n\nlink System\nworkspace ./a\nbogus line\n",
+  "v0.1.0",
+  "constant.numeric.version"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\nmodule window // comment\nversion 0.1.0\nvertex 0.1\n\nrequire objc git https://github.com/vertex-language/objc tag v0.1.0\nrequire (\n    http git https://x.dev/http branch main dir sub\n    \"@acme/log\" path ../log\n)\n\nlink System\nworkspace ./a\nbogus line\n",
+  "(",
+  "punctuation.section.parens.begin"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\nmodule window // comment\nversion 0.1.0\nvertex 0.1\n\nrequire objc git https://github.com/vertex-language/objc tag v0.1.0\nrequire (\n    http git https://x.dev/http branch main dir sub\n    \"@acme/log\" path ../log\n)\n\nlink System\nworkspace ./a\nbogus line\n",
+  "http",
+  "entity.name.namespace"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\nmodule window // comment\nversion 0.1.0\nvertex 0.1\n\nrequire objc git https://github.com/vertex-language/objc tag v0.1.0\nrequire (\n    http git https://x.dev/http branch main dir sub\n    \"@acme/log\" path ../log\n)\n\nlink System\nworkspace ./a\nbogus line\n",
+  "branch",
+  "keyword.other.option"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\nmodule window // comment\nversion 0.1.0\nvertex 0.1\n\nrequire objc git https://github.com/vertex-language/objc tag v0.1.0\nrequire (\n    http git https://x.dev/http branch main dir sub\n    \"@acme/log\" path ../log\n)\n\nlink System\nworkspace ./a\nbogus line\n",
+  "path",
+  "keyword.other.source"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\nmodule window // comment\nversion 0.1.0\nvertex 0.1\n\nrequire objc git https://github.com/vertex-language/objc tag v0.1.0\nrequire (\n    http git https://x.dev/http branch main dir sub\n    \"@acme/log\" path ../log\n)\n\nlink System\nworkspace ./a\nbogus line\n",
+  ")",
+  "punctuation.section.parens.end"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\nmodule window // comment\nversion 0.1.0\nvertex 0.1\n\nrequire objc git https://github.com/vertex-language/objc tag v0.1.0\nrequire (\n    http git https://x.dev/http branch main dir sub\n    \"@acme/log\" path ../log\n)\n\nlink System\nworkspace ./a\nbogus line\n",
+  "System",
+  "entity.name.namespace"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\nmodule window // comment\nversion 0.1.0\nvertex 0.1\n\nrequire objc git https://github.com/vertex-language/objc tag v0.1.0\nrequire (\n    http git https://x.dev/http branch main dir sub\n    \"@acme/log\" path ../log\n)\n\nlink System\nworkspace ./a\nbogus line\n",
+  "./a",
+  "string.unquoted.path"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\nmodule window // comment\nversion 0.1.0\nvertex 0.1\n\nrequire objc git https://github.com/vertex-language/objc tag v0.1.0\nrequire (\n    http git https://x.dev/http branch main dir sub\n    \"@acme/log\" path ../log\n)\n\nlink System\nworkspace ./a\nbogus line\n",
+  "bogus",
+  "invalid.illegal"
+ ],
+ [
+  "source.vssum",
+  "// Generated by vertex; do not edit by hand.\nobjc 0.1.0 git+https://github.com/vertex-language/objc?tag=v0.1.0#8633083 sha256:3d58\n",
+  "// Generated by vertex; do not edit by hand.",
+  "comment.line"
+ ],
+ [
+  "source.vssum",
+  "// Generated by vertex; do not edit by hand.\nobjc 0.1.0 git+https://github.com/vertex-language/objc?tag=v0.1.0#8633083 sha256:3d58\n",
+  "objc",
+  "entity.name.namespace"
+ ],
+ [
+  "source.vssum",
+  "// Generated by vertex; do not edit by hand.\nobjc 0.1.0 git+https://github.com/vertex-language/objc?tag=v0.1.0#8633083 sha256:3d58\n",
+  "0.1.0",
+  "constant.numeric.version"
+ ],
+ [
+  "source.vssum",
+  "// Generated by vertex; do not edit by hand.\nobjc 0.1.0 git+https://github.com/vertex-language/objc?tag=v0.1.0#8633083 sha256:3d58\n",
+  "sha256:3d58",
+  "constant.other.checksum"
  ]
 ]

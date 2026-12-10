@@ -1,0 +1,28 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "Vertex Checksums",
+  "scopeName": "source.vssum",
+  "patterns": [
+    {
+      "name": "comment.line.double-slash.vssum",
+      "match": "^\\s*//.*$"
+    },
+    {
+      "match": "^\\s*(\"(?:[^\"\\\\]|\\\\.)*\"|\\S+)\\s+(\"(?:[^\"\\\\]|\\\\.)*\"|\\S+)\\s+(\"(?:[^\"\\\\]|\\\\.)*\"|\\S+)(?:\\s+(\"(?:[^\"\\\\]|\\\\.)*\"|\\S+))?",
+      "captures": {
+        "1": {
+          "name": "entity.name.namespace.vssum"
+        },
+        "2": {
+          "name": "constant.numeric.version.vssum"
+        },
+        "3": {
+          "name": "markup.underline.link.vssum"
+        },
+        "4": {
+          "name": "constant.other.checksum.vssum"
+        }
+      }
+    }
+  ]
+}

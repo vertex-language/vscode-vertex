@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/package",
   "name": "vscode-vertex",
   "displayName": "Vertex Language Support",
-  "description": "Syntax highlighting for Vertex .vs source files",
-  "version": "7.0.0",
+  "description": "Syntax highlighting for Vertex .vs source files, vs.mod and vs.sum",
+  "version": "7.1.0",
   "publisher": "vertex-language",
   "license": "MIT",
   "repository": {
@@ -35,6 +35,28 @@
           ".vs"
         ],
         "configuration": "./language-configuration.json"
+      },
+      {
+        "id": "vertex-mod",
+        "aliases": [
+          "Vertex Module",
+          "vs.mod"
+        ],
+        "filenames": [
+          "vs.mod"
+        ],
+        "configuration": "./vsmod-language-configuration.json"
+      },
+      {
+        "id": "vertex-sum",
+        "aliases": [
+          "Vertex Checksums",
+          "vs.sum"
+        ],
+        "filenames": [
+          "vs.sum"
+        ],
+        "configuration": "./vsmod-language-configuration.json"
       }
     ],
     "grammars": [
@@ -42,6 +64,16 @@
         "language": "vertex",
         "scopeName": "source.vtx",
         "path": "./syntaxes/vertex.tmLanguage.json"
+      },
+      {
+        "language": "vertex-mod",
+        "scopeName": "source.vsmod",
+        "path": "./syntaxes/vsmod.tmLanguage.json"
+      },
+      {
+        "language": "vertex-sum",
+        "scopeName": "source.vssum",
+        "path": "./syntaxes/vssum.tmLanguage.json"
       },
       {
         "scopeName": "markdown.vertex.codeblock",

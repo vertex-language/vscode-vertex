@@ -1,0 +1,249 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "Vertex Module",
+  "scopeName": "source.vsmod",
+  "patterns": [
+    {
+      "include": "#comment"
+    },
+    {
+      "include": "#module"
+    },
+    {
+      "include": "#scalar"
+    },
+    {
+      "include": "#block"
+    },
+    {
+      "include": "#require"
+    },
+    {
+      "include": "#link"
+    },
+    {
+      "include": "#workspace"
+    },
+    {
+      "include": "#invalid"
+    }
+  ],
+  "repository": {
+    "comment": {
+      "name": "comment.line.double-slash.vsmod",
+      "match": "(?:^|(?<=\\s))//.*$"
+    },
+    "module": {
+      "match": "^\\s*(module)\\s+((?:\"(?:[^\"\\\\]|\\\\.)*\"|[^\\s\"()]+))",
+      "captures": {
+        "1": {
+          "name": "keyword.other.directive.vsmod"
+        },
+        "2": {
+          "name": "entity.name.namespace.vsmod"
+        }
+      }
+    },
+    "scalar": {
+      "match": "^\\s*(version|vertex)\\s+(\\S+)",
+      "captures": {
+        "1": {
+          "name": "keyword.other.directive.vsmod"
+        },
+        "2": {
+          "name": "constant.numeric.version.vsmod"
+        }
+      }
+    },
+    "block": {
+      "begin": "^\\s*(require|link|workspace)\\s*(\\()(?=\\s*(?://.*)?$)",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.other.directive.vsmod"
+        },
+        "2": {
+          "name": "punctuation.section.parens.begin.vsmod"
+        }
+      },
+      "end": "^\\s*(\\))",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.section.parens.end.vsmod"
+        }
+      },
+      "patterns": [
+        {
+          "name": "comment.line.double-slash.vsmod",
+          "match": "(?:^|(?<=\\s))//.*$"
+        },
+        {
+          "begin": "^\\s*((?:\"(?:[^\"\\\\]|\\\\.)*\"|[^\\s\"()]+))",
+          "beginCaptures": {
+            "1": {
+              "name": "entity.name.namespace.vsmod"
+            }
+          },
+          "end": "$",
+          "patterns": [
+            {
+              "name": "comment.line.double-slash.vsmod",
+              "match": "(?:^|(?<=\\s))//.*$"
+            },
+            {
+              "match": "(?<=\\s)(git|path)(?=\\s)",
+              "captures": {
+                "1": {
+                  "name": "keyword.other.source.vsmod"
+                }
+              }
+            },
+            {
+              "match": "(?<=\\s)(rev|tag|branch|dir)(?=\\s)",
+              "captures": {
+                "1": {
+                  "name": "keyword.other.option.vsmod"
+                }
+              }
+            },
+            {
+              "name": "markup.underline.link.vsmod",
+              "match": "\\b(?:https?|file|ssh|git)://\\S+|\\bgit@\\S+"
+            },
+            {
+              "name": "constant.numeric.version.vsmod",
+              "match": "(?<![\\w./-])v?\\d+(?:\\.\\d+)*(?:-[\\w.]+)?(?![\\w./-])"
+            },
+            {
+              "name": "string.quoted.double.vsmod",
+              "begin": "\"",
+              "end": "\"",
+              "patterns": [
+                {
+                  "name": "constant.character.escape.vsmod",
+                  "match": "\\\\[\"\\\\]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "require": {
+      "begin": "^\\s*(require)\\s+((?:\"(?:[^\"\\\\]|\\\\.)*\"|[^\\s\"()]+))",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.other.directive.vsmod"
+        },
+        "2": {
+          "name": "entity.name.namespace.vsmod"
+        }
+      },
+      "end": "$",
+      "patterns": [
+        {
+          "name": "comment.line.double-slash.vsmod",
+          "match": "(?:^|(?<=\\s))//.*$"
+        },
+        {
+          "match": "(?<=\\s)(git|path)(?=\\s)",
+          "captures": {
+            "1": {
+              "name": "keyword.other.source.vsmod"
+            }
+          }
+        },
+        {
+          "match": "(?<=\\s)(rev|tag|branch|dir)(?=\\s)",
+          "captures": {
+            "1": {
+              "name": "keyword.other.option.vsmod"
+            }
+          }
+        },
+        {
+          "name": "markup.underline.link.vsmod",
+          "match": "\\b(?:https?|file|ssh|git)://\\S+|\\bgit@\\S+"
+        },
+        {
+          "name": "constant.numeric.version.vsmod",
+          "match": "(?<![\\w./-])v?\\d+(?:\\.\\d+)*(?:-[\\w.]+)?(?![\\w./-])"
+        },
+        {
+          "name": "string.quoted.double.vsmod",
+          "begin": "\"",
+          "end": "\"",
+          "patterns": [
+            {
+              "name": "constant.character.escape.vsmod",
+              "match": "\\\\[\"\\\\]"
+            }
+          ]
+        }
+      ]
+    },
+    "link": {
+      "begin": "^\\s*(link)\\b",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.other.directive.vsmod"
+        }
+      },
+      "end": "$",
+      "patterns": [
+        {
+          "name": "comment.line.double-slash.vsmod",
+          "match": "(?:^|(?<=\\s))//.*$"
+        },
+        {
+          "name": "string.quoted.double.vsmod",
+          "begin": "\"",
+          "end": "\"",
+          "patterns": [
+            {
+              "name": "constant.character.escape.vsmod",
+              "match": "\\\\[\"\\\\]"
+            }
+          ]
+        },
+        {
+          "name": "entity.name.namespace.vsmod",
+          "match": "[^\\s\"]+"
+        }
+      ]
+    },
+    "workspace": {
+      "begin": "^\\s*(workspace)\\b",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.other.directive.vsmod"
+        }
+      },
+      "end": "$",
+      "patterns": [
+        {
+          "name": "comment.line.double-slash.vsmod",
+          "match": "(?:^|(?<=\\s))//.*$"
+        },
+        {
+          "name": "string.quoted.double.vsmod",
+          "begin": "\"",
+          "end": "\"",
+          "patterns": [
+            {
+              "name": "constant.character.escape.vsmod",
+              "match": "\\\\[\"\\\\]"
+            }
+          ]
+        },
+        {
+          "name": "string.unquoted.path.vsmod",
+          "match": "[^\\s\"]+"
+        }
+      ]
+    },
+    "invalid": {
+      "name": "invalid.illegal.directive.vsmod",
+      "match": "^\\s*[^\\s/()]\\S*"
+    }
+  }
+}

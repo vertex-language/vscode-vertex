@@ -1,7 +1,8 @@
 # Vertex Language Support
 
 VS Code syntax highlighting for [Vertex](https://github.com/vertex-language/vertex)
-`.vs` source files, and for ` ```vertex ` / ` ```vs ` code blocks in Markdown.
+`.vs` source files, a module's `vs.mod` and `vs.sum`, and ` ```vertex ` /
+` ```vs ` code blocks in Markdown.
 
 The grammar follows `src/doc/reference/grammar.md` in the compiler repo: Rust's
 grammar with the usage guide's fourteen exceptions.
@@ -28,12 +29,19 @@ grammar with the usage guide's fourteen exceptions.
 - generic brackets told apart from comparisons by spacing: `Vec<T>` vs `a < b`
 - Rust keywords Vertex reserves (`fn`, `pub`, `mod`, `move`, …) as errors, as `vsc` reports them
 
+In `vs.mod`: the directives (`module`, `version`, `vertex`, `require`, `link`,
+`workspace`) and their `( … )` blocks, module names, the sources `git` and
+`path` with `rev`, `tag`, `branch` and `dir`, URLs, versions, `//` comments,
+and unknown directives as errors. In `vs.sum`: each line's module, version,
+source and checksum.
+
 ## Develop
 
 ```bash
 npm ci
 npm test            # checks test/cases.json
 node test/tokenize.js dump source.vtx file.vs      # each token and its scopes
+node test/tokenize.js dump source.vsmod vs.mod     # the same for vs.mod (source.vssum: vs.sum)
 node test/tokenize.js invalid source.vtx **/*.vs   # tokens scoped invalid.*
 ```
 
