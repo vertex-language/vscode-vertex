@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json.schemastore.org/package",
+  "name": "vscode-vertex",
+  "displayName": "Vertex Language Support",
+  "description": "Syntax highlighting for Vertex .vs source files, vs.mod and vs.sum",
+  "version": "8.1.0",
+  "publisher": "vertex-language",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vertex-language/vscode-vertex"
+  },
+  "bugs": {
+    "url": "https://github.com/vertex-language/vscode-vertex/issues"
+  },
+  "homepage": "https://github.com/vertex-language/vscode-vertex#readme",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "keywords": [
+    "vertex",
+    "vs",
+    "vs.mod",
+    "vs.sum",
+    "pkl",
+    "syntax",
+    "highlighting"
+  ],
+  "scripts": {
+    "test": "node test/tokenize.js expect test/cases.json"
+  },
+  "devDependencies": {
+    "vscode-oniguruma": "^2.0.1",
+    "vscode-textmate": "^9.4.1"
+  },
+  "contributes": {
+    "languages": [
+      {
+        "id": "vertex",
+        "aliases": [
+          "Vertex",
+          "vertex"
+        ],
+        "extensions": [
+          ".vs"
+        ],
+        "configuration": "./language-configuration.json"
+      },
+      {
+        "id": "vertex-mod",
+        "aliases": [
+          "Vertex Module",
+          "vs.mod"
+        ],
+        "filenames": [
+          "vs.mod"
+        ],
+        "configuration": "./vsmod-language-configuration.json"
+      },
+      {
+        "id": "vertex-sum",
+        "aliases": [
+          "Vertex Checksums",
+          "vs.sum"
+        ],
+        "filenames": [
+          "vs.sum"
+        ],
+        "configuration": "./vsmod-language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "vertex",
+        "scopeName": "source.vtx",
+        "path": "./syntaxes/vertex.tmLanguage.json"
+      },
+      {
+        "language": "vertex-mod",
+        "scopeName": "source.vsmod",
+        "path": "./syntaxes/vsmod.tmLanguage.json"
+      },
+      {
+        "language": "vertex-sum",
+        "scopeName": "source.vssum",
+        "path": "./syntaxes/vssum.tmLanguage.json"
+      },
+      {
+        "scopeName": "markdown.vertex.codeblock",
+        "path": "./syntaxes/vertex-markdown-injection.tmLanguage.json",
+        "injectTo": [
+          "text.html.markdown"
+        ],
+        "embeddedLanguages": {
+          "meta.embedded.block.vertex": "vertex"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+.gitignore
+.vscodeignore
+*.vsix
+.DS_Store
+node_modules/
+test/
+package-lock.json

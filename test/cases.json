@@ -1,0 +1,848 @@
+[
+ [
+  "source.vtx",
+  "package main",
+  "package",
+  "keyword.other.package"
+ ],
+ [
+  "source.vtx",
+  "package main",
+  "main",
+  "entity.name.namespace"
+ ],
+ [
+  "source.vtx",
+  "internal func f() {}",
+  "internal",
+  "storage.modifier.visibility"
+ ],
+ [
+  "source.vtx",
+  "import \"fs\"",
+  "fs",
+  "string.quoted.double.import"
+ ],
+ [
+  "source.vtx",
+  "import { HashMap as Map } from \"collections\"",
+  "HashMap",
+  "entity.name.type"
+ ],
+ [
+  "source.vtx",
+  "import { HashMap as Map } from \"collections\"",
+  "from",
+  "keyword.control.import"
+ ],
+ [
+  "source.vtx",
+  "import http, { Error } from \"http\"",
+  "http",
+  "entity.name.namespace"
+ ],
+ [
+  "source.vtx",
+  "@derive(Debug, Clone)",
+  "derive",
+  "entity.name.function.decorator"
+ ],
+ [
+  "source.vtx",
+  "@cfg(target_os = \"linux\")",
+  "linux",
+  "string.quoted.double"
+ ],
+ [
+  "source.vtx",
+  "@cfg(target_os = \"linux\")\nfunc f() {}",
+  "f",
+  "entity.name.function"
+ ],
+ [
+  "source.vtx",
+  "public struct Point { x: int32 }",
+  "Point",
+  "entity.name.type"
+ ],
+ [
+  "source.vtx",
+  "public struct Point { x: int32 }",
+  "int32",
+  "support.type.primitive"
+ ],
+ [
+  "source.vtx",
+  "struct Pair<a, T> {}",
+  "a",
+  "storage.modifier.lifetime"
+ ],
+ [
+  "source.vtx",
+  "class Node {}",
+  "class",
+  "storage.type"
+ ],
+ [
+  "source.vtx",
+  "union Bits { a: uint32 }",
+  "Bits",
+  "entity.name.type"
+ ],
+ [
+  "source.vtx",
+  "trait Shape { func area(&self) -> float64 }",
+  "area",
+  "entity.name.function"
+ ],
+ [
+  "source.vtx",
+  "trait Shape { func area(&self) -> float64 }",
+  "self",
+  "variable.language.self"
+ ],
+ [
+  "source.vtx",
+  "implement<T: Clone> Stack<T> {}",
+  "implement",
+  "keyword.other.implement"
+ ],
+ [
+  "source.vtx",
+  "func add(a: int64, b: int64) -> int64 { a + b }",
+  "add",
+  "entity.name.function"
+ ],
+ [
+  "source.vtx",
+  "func add(a: int64, b: int64) -> int64 { a + b }",
+  "b",
+  "variable.parameter"
+ ],
+ [
+  "source.vtx",
+  "func (t: &Task) isOpen() -> bool { true }",
+  "t",
+  "variable.parameter"
+ ],
+ [
+  "source.vtx",
+  "func (t: &Task) isOpen() -> bool { true }",
+  "isOpen",
+  "entity.name.function"
+ ],
+ [
+  "source.vtx",
+  "func (var t: Task) bumped() {}",
+  "var",
+  "storage.modifier.var"
+ ],
+ [
+  "source.vtx",
+  "func spawn<T: Send + static, F: FnOnce() -> T + Send>(f: F) {}",
+  "f",
+  "variable.parameter"
+ ],
+ [
+  "source.vtx",
+  "func spawn<T: Send + static, F: FnOnce() -> T + Send>(f: F) {}",
+  "spawn",
+  "entity.name.function"
+ ],
+ [
+  "source.vtx",
+  "func force<a>(this: &a Lazy<T>) -> &a T {}",
+  "a",
+  "storage.modifier.lifetime"
+ ],
+ [
+  "source.vtx",
+  "let s: &static string = x",
+  "static",
+  "storage.modifier.lifetime"
+ ],
+ [
+  "source.vtx",
+  "let g: MutexGuard<a, T> = m.lock()",
+  "a",
+  "storage.modifier.lifetime"
+ ],
+ [
+  "source.vtx",
+  "let n = &x as uint",
+  "x ",
+  "!storage.modifier.lifetime"
+ ],
+ [
+  "source.vtx",
+  "let f = func(x) { x + 1 }",
+  "func",
+  "storage.type.function"
+ ],
+ [
+  "source.vtx",
+  "let f = func(x) { x + 1 }",
+  "f",
+  "variable.other.declaration"
+ ],
+ [
+  "source.vtx",
+  "var total = 0",
+  "var",
+  "storage.type.var"
+ ],
+ [
+  "source.vtx",
+  "weak var parent: Node",
+  "weak",
+  "storage.modifier.weak"
+ ],
+ [
+  "source.vtx",
+  "static NEXT_ID: AtomicUint = AtomicUint.new(2)",
+  "NEXT_ID",
+  "variable.other.constant"
+ ],
+ [
+  "source.vtx",
+  "const MAX: uint = 10",
+  "MAX",
+  "variable.other.constant"
+ ],
+ [
+  "source.vtx",
+  "unsafe extern \"C\" { safe func abs(n: c_int) -> c_int }",
+  "safe",
+  "storage.modifier"
+ ],
+ [
+  "source.vtx",
+  "unsafe extern \"C\" { safe func abs(n: c_int) -> c_int }",
+  "c_int",
+  "support.type.primitive"
+ ],
+ [
+  "source.vtx",
+  "let p = &raw const x",
+  "raw",
+  "storage.modifier"
+ ],
+ [
+  "source.vtx",
+  "outer: loop { break outer }",
+  "outer",
+  "entity.name.label"
+ ],
+ [
+  "source.vtx",
+  "while true { continue outer }",
+  "outer",
+  "entity.name.label"
+ ],
+ [
+  "source.vtx",
+  "let v = break value + 1",
+  " value ",
+  "!entity.name.label"
+ ],
+ [
+  "source.vtx",
+  "match x { Option.Some(v) => v }",
+  "match",
+  "keyword.control"
+ ],
+ [
+  "source.vtx",
+  "let y = fut.await?",
+  "await",
+  "keyword.control.await"
+ ],
+ [
+  "source.vtx",
+  "let y = fut.await?",
+  "?",
+  "keyword.operator.question"
+ ],
+ [
+  "source.vtx",
+  "for i in 0..=10 {}",
+  "..=",
+  "keyword.operator.range"
+ ],
+ [
+  "source.vtx",
+  "println(\"x = {x} {:?}\", y)",
+  "println",
+  "support.function.builtin"
+ ],
+ [
+  "source.vtx",
+  "println(\"x = {x} {:?}\", y)",
+  "x",
+  "constant.other.placeholder"
+ ],
+ [
+  "source.vtx",
+  "println(\"{{literal}}\")",
+  "{{",
+  "constant.character.escape"
+ ],
+ [
+  "source.vtx",
+  "let s = \"{not a placeholder}\"",
+  "{not a placeholder}",
+  "!constant.other.placeholder"
+ ],
+ [
+  "source.vtx",
+  "let v = vec[1, 2, 3]",
+  "vec",
+  "support.function.builtin"
+ ],
+ [
+  "source.vtx",
+  "let c = '\\n'",
+  "\\n",
+  "constant.character.escape"
+ ],
+ [
+  "source.vtx",
+  "let c = 'a'",
+  "a",
+  "string.quoted.single.char"
+ ],
+ [
+  "source.vtx",
+  "let r = r#\"a \"b\"\"#",
+  "a \"b\"",
+  "string.quoted.other.raw"
+ ],
+ [
+  "source.vtx",
+  "let p = c\"hello\"",
+  "c",
+  "storage.type.string"
+ ],
+ [
+  "source.vtx",
+  "let b = b'x'",
+  "x",
+  "string.quoted.single.char"
+ ],
+ [
+  "source.vtx",
+  "let n = 0x1F",
+  "0x1F",
+  "constant.numeric.hex"
+ ],
+ [
+  "source.vtx",
+  "let n = 0b1010",
+  "0b1010",
+  "constant.numeric.binary"
+ ],
+ [
+  "source.vtx",
+  "let n = 1_000u64",
+  "u64",
+  "entity.name.type.numeric"
+ ],
+ [
+  "source.vtx",
+  "let f = 2.5e-3",
+  "2.5e-3",
+  "constant.numeric.float"
+ ],
+ [
+  "source.vtx",
+  "let t = x.0",
+  "0",
+  "constant.numeric.decimal"
+ ],
+ [
+  "source.vtx",
+  "let g: Arc<Mutex<T>> = a",
+  "<",
+  "punctuation.definition.generic.begin"
+ ],
+ [
+  "source.vtx",
+  "let g: Arc<Mutex<T>> = a",
+  ">>",
+  "punctuation.definition.generic.end"
+ ],
+ [
+  "source.vtx",
+  "if a < b {}",
+  "<",
+  "keyword.operator.comparison"
+ ],
+ [
+  "source.vtx",
+  "let s = x >> 2",
+  ">>",
+  "keyword.operator.bitwise.shift"
+ ],
+ [
+  "source.vtx",
+  "let x = Status.Todo",
+  "Todo",
+  "entity.name.type"
+ ],
+ [
+  "source.vtx",
+  "pub fn main() {}",
+  "pub",
+  "invalid.illegal.reserved"
+ ],
+ [
+  "source.vtx",
+  "pub fn main() {}",
+  "fn",
+  "invalid.illegal.reserved"
+ ],
+ [
+  "source.vtx",
+  "let x = y.box",
+  "box",
+  "!invalid"
+ ],
+ [
+  "source.vtx",
+  "/// Adds `a` and `b`.",
+  "`a`",
+  "markup.inline.raw"
+ ],
+ [
+  "source.vtx",
+  "//! Package docs",
+  "//!",
+  "invalid.illegal"
+ ],
+ [
+  "source.vtx",
+  "/*! Package docs */",
+  "/*!",
+  "invalid.illegal"
+ ],
+ [
+  "source.vtx",
+  "/// Package docs",
+  "///",
+  "comment.line.documentation"
+ ],
+ [
+  "source.vtx",
+  "/* outer /* inner */ still */ x",
+  " still ",
+  "comment.block"
+ ],
+ [
+  "source.vtx",
+  "// plain",
+  " plain",
+  "comment.line.double-slash"
+ ],
+ [
+  "source.vtx",
+  "#!/usr/bin/env vsc",
+  "#!/usr/bin/env vsc",
+  "comment.line.shebang"
+ ],
+ [
+  "source.vtx",
+  "package main\nstruct T {}\nimplement T {\n    public func join(var self) -> int { 1 }\n}",
+  "var",
+  "storage.modifier.var"
+ ],
+ [
+  "source.vtx",
+  "package main\nstruct T {}\nimplement T {\n    public func join(var self) -> int { 1 }\n}",
+  "self",
+  "variable.language.self"
+ ],
+ [
+  "source.vtx",
+  "package main\nstruct T {}\nimplement T {\n    public func join(var self) -> int { 1 }\n}",
+  "self",
+  "!variable.other"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  "// Native windows.",
+  "comment.line"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  "/// The module's doc comment.",
+  "comment.line.documentation"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  "name",
+  "keyword.other.directive"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  "license",
+  "keyword.other.directive"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  "deps",
+  "keyword.other.directive"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  "http",
+  "entity.name.namespace"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  "@acme/log",
+  "entity.name.namespace"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  "[",
+  "punctuation.brackets.square"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  "path",
+  "keyword.other.option"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  "tag",
+  "keyword.other.option"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  ";",
+  "punctuation.separator.semicolon"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  "from",
+  "keyword.other.option"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  "optional",
+  "keyword.other.option"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  "true",
+  "constant.language.boolean"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  "features",
+  "keyword.other.directive"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  "defaultFeatures",
+  "keyword.other.directive"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  "links",
+  "keyword.other.directive"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  "target",
+  "keyword.other.directive"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  "macos",
+  "entity.name.namespace"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  "all(unix, not(macos))",
+  "entity.name.namespace"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  "darwin",
+  "entity.name.namespace"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  "patch",
+  "keyword.other.directive"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  "rev",
+  "keyword.other.option"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  "workspace",
+  "keyword.other.directive"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  "members",
+  "keyword.other.directive"
+ ],
+ [
+  "source.vsmod",
+  "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
+  " still a comment ",
+  "comment.block"
+ ],
+ [
+  "source.vssum",
+  "// Generated by vertex; do not edit by hand.\nversion = 2\n\npackages {\n    [\"http\"] {\n        version = \"0.1.0\"\n        source = \"gh:vertex-language/http?tag=v0.1.0#8633083\"\n        checksum = \"sha256:3d58ab\"\n        deps { \"json\"; \"url\" }\n    }\n}\n",
+  "// Generated by vertex; do not edit by hand.",
+  "comment.line"
+ ],
+ [
+  "source.vssum",
+  "// Generated by vertex; do not edit by hand.\nversion = 2\n\npackages {\n    [\"http\"] {\n        version = \"0.1.0\"\n        source = \"gh:vertex-language/http?tag=v0.1.0#8633083\"\n        checksum = \"sha256:3d58ab\"\n        deps { \"json\"; \"url\" }\n    }\n}\n",
+  "version",
+  "keyword.other.option"
+ ],
+ [
+  "source.vssum",
+  "// Generated by vertex; do not edit by hand.\nversion = 2\n\npackages {\n    [\"http\"] {\n        version = \"0.1.0\"\n        source = \"gh:vertex-language/http?tag=v0.1.0#8633083\"\n        checksum = \"sha256:3d58ab\"\n        deps { \"json\"; \"url\" }\n    }\n}\n",
+  "2",
+  "constant.numeric"
+ ],
+ [
+  "source.vssum",
+  "// Generated by vertex; do not edit by hand.\nversion = 2\n\npackages {\n    [\"http\"] {\n        version = \"0.1.0\"\n        source = \"gh:vertex-language/http?tag=v0.1.0#8633083\"\n        checksum = \"sha256:3d58ab\"\n        deps { \"json\"; \"url\" }\n    }\n}\n",
+  "packages",
+  "keyword.other.directive"
+ ],
+ [
+  "source.vssum",
+  "// Generated by vertex; do not edit by hand.\nversion = 2\n\npackages {\n    [\"http\"] {\n        version = \"0.1.0\"\n        source = \"gh:vertex-language/http?tag=v0.1.0#8633083\"\n        checksum = \"sha256:3d58ab\"\n        deps { \"json\"; \"url\" }\n    }\n}\n",
+  "http",
+  "entity.name.namespace"
+ ],
+ [
+  "source.vssum",
+  "// Generated by vertex; do not edit by hand.\nversion = 2\n\npackages {\n    [\"http\"] {\n        version = \"0.1.0\"\n        source = \"gh:vertex-language/http?tag=v0.1.0#8633083\"\n        checksum = \"sha256:3d58ab\"\n        deps { \"json\"; \"url\" }\n    }\n}\n",
+  "source",
+  "keyword.other.option"
+ ],
+ [
+  "source.vssum",
+  "// Generated by vertex; do not edit by hand.\nversion = 2\n\npackages {\n    [\"http\"] {\n        version = \"0.1.0\"\n        source = \"gh:vertex-language/http?tag=v0.1.0#8633083\"\n        checksum = \"sha256:3d58ab\"\n        deps { \"json\"; \"url\" }\n    }\n}\n",
+  "checksum",
+  "keyword.other.option"
+ ],
+ [
+  "source.vssum",
+  "// Generated by vertex; do not edit by hand.\nversion = 2\n\npackages {\n    [\"http\"] {\n        version = \"0.1.0\"\n        source = \"gh:vertex-language/http?tag=v0.1.0#8633083\"\n        checksum = \"sha256:3d58ab\"\n        deps { \"json\"; \"url\" }\n    }\n}\n",
+  "sha256:",
+  "storage.type.checksum"
+ ],
+ [
+  "source.vssum",
+  "// Generated by vertex; do not edit by hand.\nversion = 2\n\npackages {\n    [\"http\"] {\n        version = \"0.1.0\"\n        source = \"gh:vertex-language/http?tag=v0.1.0#8633083\"\n        checksum = \"sha256:3d58ab\"\n        deps { \"json\"; \"url\" }\n    }\n}\n",
+  "3d58ab",
+  "constant.other.checksum"
+ ],
+ [
+  "source.vssum",
+  "// Generated by vertex; do not edit by hand.\nversion = 2\n\npackages {\n    [\"http\"] {\n        version = \"0.1.0\"\n        source = \"gh:vertex-language/http?tag=v0.1.0#8633083\"\n        checksum = \"sha256:3d58ab\"\n        deps { \"json\"; \"url\" }\n    }\n}\n",
+  "deps",
+  "keyword.other.directive"
+ ],
+ [
+  "source.vssum",
+  "// Generated by vertex; do not edit by hand.\nversion = 2\n\npackages {\n    [\"http\"] {\n        version = \"0.1.0\"\n        source = \"gh:vertex-language/http?tag=v0.1.0#8633083\"\n        checksum = \"sha256:3d58ab\"\n        deps { \"json\"; \"url\" }\n    }\n}\n",
+  ";",
+  "punctuation.separator.semicolon"
+ ],
+ [
+  "source.vtx",
+  "kernel func saxpy(a: float32, x: &[float32], y: &mut [float32]) {}",
+  "kernel",
+  "storage.modifier.kernel"
+ ],
+ [
+  "source.vtx",
+  "kernel func saxpy(a: float32, x: &[float32], y: &mut [float32]) {}",
+  "saxpy",
+  "entity.name.function"
+ ],
+ [
+  "source.vtx",
+  "public kernel func scale<T: gpu.Float>(k: T, xs: &mut [T]) {}",
+  "kernel",
+  "storage.modifier.kernel"
+ ],
+ [
+  "source.vtx",
+  "func kernel(kernel: uint32) {}",
+  "kernel",
+  "!storage.modifier.kernel"
+ ],
+ [
+  "source.vtx",
+  "@groupSize(256)\nkernel func groupSums(xs: &[float32]) {\n    group var partial: [float32; 64]\n}",
+  "groupSize",
+  "entity.name.function.decorator"
+ ],
+ [
+  "source.vtx",
+  "@groupSize(256)\nkernel func groupSums(xs: &[float32]) {\n    group var partial: [float32; 64]\n}",
+  "group",
+  "storage.modifier.group"
+ ],
+ [
+  "source.vtx",
+  "@groupSize(256)\nkernel func groupSums(xs: &[float32]) {\n    group var partial: [float32; 64]\n}",
+  "partial",
+  "variable.other.declaration"
+ ],
+ [
+  "source.vtx",
+  "let group = 1",
+  "group",
+  "!storage.modifier.group"
+ ],
+ [
+  "source.vtx",
+  "let a: float16 = 2.0f16\nlet b: bfloat16 = 0.5bf16",
+  "float16",
+  "support.type.primitive"
+ ],
+ [
+  "source.vtx",
+  "let a: float16 = 2.0f16\nlet b: bfloat16 = 0.5bf16",
+  "f16",
+  "entity.name.type.numeric"
+ ],
+ [
+  "source.vtx",
+  "let a: float16 = 2.0f16\nlet b: bfloat16 = 0.5bf16",
+  "bfloat16",
+  "support.type.primitive"
+ ],
+ [
+  "source.vtx",
+  "let a: float16 = 2.0f16\nlet b: bfloat16 = 0.5bf16",
+  "bf16",
+  "entity.name.type.numeric"
+ ],
+ [
+  "source.vtx",
+  "let v: float32x4 = float32x4.splat(2.0)\nlet h: Vec<float16x8> = Vec.new()\nlet b: Buffer<bfloat16> = d.zeros<float32x3>(4)?",
+  "float32x4",
+  "support.type.primitive"
+ ],
+ [
+  "source.vtx",
+  "let v: float32x4 = float32x4.splat(2.0)\nlet h: Vec<float16x8> = Vec.new()\nlet b: Buffer<bfloat16> = d.zeros<float32x3>(4)?",
+  "float16x8",
+  "support.type.primitive"
+ ],
+ [
+  "source.vtx",
+  "let v: float32x4 = float32x4.splat(2.0)\nlet h: Vec<float16x8> = Vec.new()\nlet b: Buffer<bfloat16> = d.zeros<float32x3>(4)?",
+  "bfloat16",
+  "support.type.primitive"
+ ],
+ [
+  "source.vtx",
+  "let v: float32x4 = float32x4.splat(2.0)\nlet h: Vec<float16x8> = Vec.new()\nlet b: Buffer<bfloat16> = d.zeros<float32x3>(4)?",
+  "float32x3",
+  "support.type.primitive"
+ ],
+ [
+  "source.vtx",
+  "@cfg(gpu = \"nvidia\") import nv from \"gpu/nvidia\"",
+  "import",
+  "keyword.control.import"
+ ],
+ [
+  "source.vtx",
+  "@cfg(gpu = \"nvidia\") import nv from \"gpu/nvidia\"",
+  "gpu/nvidia",
+  "string.quoted.double.import"
+ ],
+ [
+  "source.vtx",
+  "public import { Serialize, Deserialize } from \"serial_derive\"",
+  "public",
+  "storage.modifier.visibility"
+ ],
+ [
+  "source.vtx",
+  "public import { Serialize, Deserialize } from \"serial_derive\"",
+  "import",
+  "keyword.control.import"
+ ],
+ [
+  "source.vtx",
+  "public import { Serialize, Deserialize } from \"serial_derive\"",
+  "serial_derive",
+  "string.quoted.double.import"
+ ],
+ [
+  "source.vtx",
+  "public macro square($x:expr) { $x * $x }",
+  "macro",
+  "storage.type.macro"
+ ],
+ [
+  "source.vtx",
+  "public macro square($x:expr) { $x * $x }",
+  "square",
+  "entity.name.function.macro"
+ ],
+ [
+  "source.vtx",
+  "public macro square($x:expr) { $x * $x }",
+  "x",
+  "variable.other.metavariable"
+ ],
+ [
+  "source.vtx",
+  "public macro square($x:expr) { $x * $x }",
+  "expr",
+  "storage.type.fragment"
+ ],
+ [
+  "source.vtx",
+  "macro sum {\n    ($first:expr $(, $rest:expr)*) => { $first + sum($($rest),*) }\n}",
+  "$",
+  "keyword.operator.macro.repetition"
+ ]
+]

@@ -1,0 +1,167 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "Vertex Checksums",
+  "scopeName": "source.vssum",
+  "comment": "Vertex vs.sum v2 lockfile (src/tools/vertex/src/lockfile.rs): `version`, and `packages { [\"name\"] { version; source; checksum; deps { … } } }`.",
+  "patterns": [
+    {
+      "include": "#comments"
+    },
+    {
+      "include": "#keys"
+    },
+    {
+      "include": "#values"
+    },
+    {
+      "include": "#punctuation"
+    }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        {
+          "name": "comment.line.documentation.vssum",
+          "match": "///.*$"
+        },
+        {
+          "name": "comment.line.double-slash.vssum",
+          "match": "//.*$"
+        },
+        {
+          "include": "#block-comment"
+        }
+      ]
+    },
+    "block-comment": {
+      "name": "comment.block.vssum",
+      "begin": "/\\*",
+      "end": "\\*/",
+      "patterns": [
+        {
+          "include": "#block-comment"
+        }
+      ]
+    },
+    "keys": {
+      "patterns": [
+        {
+          "match": "(?<![\\w\\]])(packages|deps)(?=\\s*(?:=|\\{))",
+          "captures": {
+            "1": {
+              "name": "keyword.other.directive.vssum"
+            }
+          }
+        },
+        {
+          "match": "(?<![\\w\\]])(version|source|checksum)(?=\\s*(?:=|\\{))",
+          "captures": {
+            "1": {
+              "name": "keyword.other.option.vssum"
+            }
+          }
+        },
+        {
+          "match": "(?:(\\[)\\s*(\")((?:[^\"\\\\]|\\\\.)*)(\")\\s*(\\])|([A-Za-z_][A-Za-z0-9_]*))(?=\\s*(?:=|\\{))",
+          "captures": {
+            "1": {
+              "name": "punctuation.brackets.square.vssum"
+            },
+            "2": {
+              "name": "punctuation.definition.string.begin.vssum"
+            },
+            "3": {
+              "name": "entity.name.namespace.vssum"
+            },
+            "4": {
+              "name": "punctuation.definition.string.end.vssum"
+            },
+            "5": {
+              "name": "punctuation.brackets.square.vssum"
+            },
+            "6": {
+              "name": "entity.name.namespace.vssum"
+            }
+          }
+        }
+      ]
+    },
+    "values": {
+      "patterns": [
+        {
+          "match": "(\")(sha256:)(\\h+)(\")",
+          "captures": {
+            "0": {
+              "name": "string.quoted.double.vssum"
+            },
+            "1": {
+              "name": "punctuation.definition.string.begin.vssum"
+            },
+            "2": {
+              "name": "storage.type.checksum.vssum"
+            },
+            "3": {
+              "name": "constant.other.checksum.vssum"
+            },
+            "4": {
+              "name": "punctuation.definition.string.end.vssum"
+            }
+          }
+        },
+        {
+          "name": "string.quoted.double.vssum",
+          "begin": "\"",
+          "end": "\"",
+          "beginCaptures": {
+            "0": {
+              "name": "punctuation.definition.string.begin.vssum"
+            }
+          },
+          "endCaptures": {
+            "0": {
+              "name": "punctuation.definition.string.end.vssum"
+            }
+          },
+          "patterns": [
+            {
+              "name": "constant.character.escape.vssum",
+              "match": "\\\\(?:[\"\\\\nrt]|u\\{\\h{1,6}\\})"
+            },
+            {
+              "name": "invalid.illegal.escape.vssum",
+              "match": "\\\\."
+            }
+          ]
+        },
+        {
+          "name": "constant.numeric.integer.vssum",
+          "match": "(?<![\\w.])-?\\d[\\d_]*\\b"
+        }
+      ]
+    },
+    "punctuation": {
+      "patterns": [
+        {
+          "name": "punctuation.brackets.curly.begin.vssum",
+          "match": "\\{"
+        },
+        {
+          "name": "punctuation.brackets.curly.end.vssum",
+          "match": "\\}"
+        },
+        {
+          "name": "punctuation.separator.semicolon.vssum",
+          "match": ";"
+        },
+        {
+          "name": "keyword.operator.assignment.vssum",
+          "match": "="
+        },
+        {
+          "name": "invalid.illegal.separator.vssum",
+          "match": ","
+        }
+      ]
+    }
+  }
+}

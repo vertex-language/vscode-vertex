@@ -1,0 +1,159 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "Vertex Module",
+  "scopeName": "source.vsmod",
+  "comment": "Vertex vs.mod v2: the Apple Pkl subset that `vertex` reads (src/tools/vertex/src/manifest.rs and pkl.rs). Keys are identifiers or [\"quoted\"]; separators are newlines or `;`.",
+  "patterns": [
+    {
+      "include": "#comments"
+    },
+    {
+      "include": "#keys"
+    },
+    {
+      "include": "#values"
+    },
+    {
+      "include": "#punctuation"
+    }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        {
+          "name": "comment.line.documentation.vsmod",
+          "match": "///.*$"
+        },
+        {
+          "name": "comment.line.double-slash.vsmod",
+          "match": "//.*$"
+        },
+        {
+          "include": "#block-comment"
+        }
+      ]
+    },
+    "block-comment": {
+      "name": "comment.block.vsmod",
+      "begin": "/\\*",
+      "end": "\\*/",
+      "patterns": [
+        {
+          "include": "#block-comment"
+        }
+      ]
+    },
+    "keys": {
+      "patterns": [
+        {
+          "match": "(?<![\\w\\]])(name|version|vertex|kind|license|description|repository)(?=\\s*(?:=|\\{))",
+          "captures": {
+            "1": {
+              "name": "keyword.other.directive.vsmod"
+            }
+          }
+        },
+        {
+          "match": "(?<![\\w\\]])(deps|devDeps|features|defaultFeatures|links|target|patch|workspace|members)(?=\\s*(?:=|\\{))",
+          "captures": {
+            "1": {
+              "name": "keyword.other.directive.vsmod"
+            }
+          }
+        },
+        {
+          "match": "(?<![\\w\\]])(from|git|path|tag|branch|rev|dir|optional)(?=\\s*(?:=|\\{))",
+          "captures": {
+            "1": {
+              "name": "keyword.other.option.vsmod"
+            }
+          }
+        },
+        {
+          "match": "(?:(\\[)\\s*(\")((?:[^\"\\\\]|\\\\.)*)(\")\\s*(\\])|([A-Za-z_][A-Za-z0-9_]*))(?=\\s*(?:=|\\{))",
+          "captures": {
+            "1": {
+              "name": "punctuation.brackets.square.vsmod"
+            },
+            "2": {
+              "name": "punctuation.definition.string.begin.vsmod"
+            },
+            "3": {
+              "name": "entity.name.namespace.vsmod"
+            },
+            "4": {
+              "name": "punctuation.definition.string.end.vsmod"
+            },
+            "5": {
+              "name": "punctuation.brackets.square.vsmod"
+            },
+            "6": {
+              "name": "entity.name.namespace.vsmod"
+            }
+          }
+        }
+      ]
+    },
+    "values": {
+      "patterns": [
+        {
+          "name": "string.quoted.double.vsmod",
+          "begin": "\"",
+          "end": "\"",
+          "beginCaptures": {
+            "0": {
+              "name": "punctuation.definition.string.begin.vsmod"
+            }
+          },
+          "endCaptures": {
+            "0": {
+              "name": "punctuation.definition.string.end.vsmod"
+            }
+          },
+          "patterns": [
+            {
+              "name": "constant.character.escape.vsmod",
+              "match": "\\\\(?:[\"\\\\nrt]|u\\{\\h{1,6}\\})"
+            },
+            {
+              "name": "invalid.illegal.escape.vsmod",
+              "match": "\\\\."
+            }
+          ]
+        },
+        {
+          "name": "constant.language.boolean.vsmod",
+          "match": "\\b(true|false)\\b"
+        },
+        {
+          "name": "constant.numeric.integer.vsmod",
+          "match": "(?<![\\w.])-?\\d[\\d_]*\\b"
+        }
+      ]
+    },
+    "punctuation": {
+      "patterns": [
+        {
+          "name": "punctuation.brackets.curly.begin.vsmod",
+          "match": "\\{"
+        },
+        {
+          "name": "punctuation.brackets.curly.end.vsmod",
+          "match": "\\}"
+        },
+        {
+          "name": "punctuation.separator.semicolon.vsmod",
+          "match": ";"
+        },
+        {
+          "name": "keyword.operator.assignment.vsmod",
+          "match": "="
+        },
+        {
+          "name": "invalid.illegal.separator.vsmod",
+          "match": ","
+        }
+      ]
+    }
+  }
+}
