@@ -1,6 +1,7 @@
 // Tokenizes with VS Code's own TextMate engine, against syntaxes/.
 //   node test/tokenize.js dump <scope> <file>         each token and its scopes
 //   node test/tokenize.js invalid <scope> <files...>  tokens scoped invalid.*
+//   node test/tokenize.js bare <scope> <files...>     words with no scope, most common first
 //   node test/tokenize.js expect <cases.json>         check each [scope, source, token, scope]
 //
 // In a case, the wanted scope is a substring of one of the token's

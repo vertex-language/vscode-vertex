@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
   "name": "Vertex",
   "scopeName": "source.vtx",
-  "comment": "Vertex .vs source, after vertex/src/doc/reference/grammar.md (Rust's grammar with the usage guide's fourteen exceptions) plus the `macro` items Vertex 0.2 added, which grammar.md does not cover yet. Checked against Vertex 0.2.1.",
+  "comment": "Vertex .vs source, after vertex/src/doc/reference/grammar.md (Rust's grammar with the usage guide's fourteen exceptions) plus the `macro` items Vertex 0.2 added, which grammar.md does not cover yet. Checked against Vertex 0.2.1 with v2 errors (`raises`, `raise`, `try … except`).",
   "fileTypes": [
     "vs"
   ],
@@ -561,9 +561,9 @@
       ]
     },
     "function-declaration": {
-      "comment": "func name<…>(…), and the flat receiver form func (t: &Task) name(…). A function literal func(x) { … } has no name and isn't matched here.",
-      "begin": "\\b(func)\\s+(?=(?:\\([^()]*\\)\\s*)?[_\\p{L}][_\\p{L}\\p{N}]*\\s*[<(])",
-      "end": "(?<=\\))(?!\\s*[_\\p{L}][_\\p{L}\\p{N}]*\\s*[<(])",
+      "comment": "func name<…>(…), and the flat receiver form func (t: &Task) name(…). A function literal func(x) { … } has no name and isn't matched here. `raises (` after the parameters isn't a name.",
+      "begin": "\\b(func)\\s+(?=(?:\\([^()]*\\)\\s*)?(?!raises\\b)[_\\p{L}][_\\p{L}\\p{N}]*\\s*[<(])",
+      "end": "(?<=\\))(?!\\s*(?!raises\\b)[_\\p{L}][_\\p{L}\\p{N}]*\\s*[<(])",
       "beginCaptures": {
         "1": {
           "name": "storage.type.function.vertex"
@@ -970,6 +970,22 @@
           "name": "keyword.control.vertex"
         },
         {
+          "comment": "`except e {` binds e.",
+          "match": "\\b(except)\\s+([_\\p{Ll}][_\\p{L}\\p{N}]*)(?=\\s*(?:\\{|$))",
+          "captures": {
+            "1": {
+              "name": "keyword.control.exception.vertex"
+            },
+            "2": {
+              "name": "variable.other.declaration.vertex"
+            }
+          }
+        },
+        {
+          "match": "\\b(raises|raise|try|except)\\b",
+          "name": "keyword.control.exception.vertex"
+        },
+        {
           "match": "(?<=\\.)\\s*await\\b|\\bawait\\b",
           "name": "keyword.control.await.vertex"
         },
@@ -1038,7 +1054,7 @@
           "name": "variable.language.self.vertex"
         },
         {
-          "match": "(?<![.\\p{L}\\p{N}_])(abstract|become|box|crate|do|final|fn|gen|mod|move|override|priv|pub|super|try|typeof|unsized|virtual|yield)\\b",
+          "match": "(?<![.\\p{L}\\p{N}_])(abstract|become|box|crate|do|final|fn|gen|mod|move|override|priv|pub|super|typeof|unsized|virtual|yield)\\b",
           "name": "invalid.illegal.reserved.vertex"
         }
       ]

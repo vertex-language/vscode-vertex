@@ -1,5 +1,14 @@
 # Changelog
 
+## 8.2.0
+
+Vertex's v2 errors.
+
+- `raises`, `raise`, `try` and `except` are control keywords, and `try` is no longer
+  flagged as reserved. The name in `except e { … }` is highlighted as a new variable.
+- `func f() raises (func(int)) -> T`: `raises` before a parenthesized error type isn't
+  taken for the function's name.
+
 ## 8.1.0
 
 Checked against Vertex 0.2.1. Nothing in 0.2.1 needed new `.vs` highlighting.

@@ -468,6 +468,138 @@
   "!variable.other"
  ],
  [
+  "source.vtx",
+  "func parsePort(text: &string) raises ParseIntError -> uint16 {}",
+  "raises",
+  "keyword.control.exception"
+ ],
+ [
+  "source.vtx",
+  "func parsePort(text: &string) raises ParseIntError -> uint16 {}",
+  "ParseIntError",
+  "entity.name.type"
+ ],
+ [
+  "source.vtx",
+  "func parsePort(text: &string) raises ParseIntError -> uint16 {}",
+  "parsePort",
+  "entity.name.function"
+ ],
+ [
+  "source.vtx",
+  "func f(a: int) raises (func(int)) -> bool { g() }",
+  "raises",
+  "keyword.control.exception"
+ ],
+ [
+  "source.vtx",
+  "func f(a: int) raises (func(int)) -> bool { g() }",
+  "raises",
+  "!entity.name.function"
+ ],
+ [
+  "source.vtx",
+  "func f(a: int) raises (func(int)) -> bool { g() }",
+  "g",
+  "entity.name.function.call"
+ ],
+ [
+  "source.vtx",
+  "func (s: &Store) open() raises E -> Task {}",
+  "open",
+  "entity.name.function"
+ ],
+ [
+  "source.vtx",
+  "func (s: &Store) open() raises E -> Task {}",
+  "raises",
+  "keyword.control.exception"
+ ],
+ [
+  "source.vtx",
+  "func apply<F: Fn(int) raises E -> T>(f: F) raises E -> T {}",
+  "f",
+  "variable.parameter"
+ ],
+ [
+  "source.vtx",
+  "func apply<F: Fn(int) raises E -> T>(f: F) raises E -> T {}",
+  "raises",
+  "keyword.control.exception"
+ ],
+ [
+  "source.vtx",
+  "let f = func(x) raises E { x }",
+  "raises",
+  "keyword.control.exception"
+ ],
+ [
+  "source.vtx",
+  "struct Button {\n    onClick: func(uint32)\n        raises io.Error\n}",
+  "raises",
+  "keyword.control.exception"
+ ],
+ [
+  "source.vtx",
+  "raise ConfigError.Missing(key)",
+  "raise",
+  "keyword.control.exception"
+ ],
+ [
+  "source.vtx",
+  "raise ConfigError.Missing(key)",
+  "ConfigError",
+  "entity.name.type"
+ ],
+ [
+  "source.vtx",
+  "let p = try { parse(s)? } except e { log(e); 80 }",
+  "try",
+  "keyword.control.exception"
+ ],
+ [
+  "source.vtx",
+  "let p = try { parse(s)? } except e { log(e); 80 }",
+  "try",
+  "!invalid"
+ ],
+ [
+  "source.vtx",
+  "let p = try { parse(s)? } except e { log(e); 80 }",
+  "except",
+  "keyword.control.exception"
+ ],
+ [
+  "source.vtx",
+  "let p = try { parse(s)? } except e { log(e); 80 }",
+  "e",
+  "variable.other.declaration"
+ ],
+ [
+  "source.vtx",
+  "try raises ConfigError { f()? } except { 0 }",
+  "raises",
+  "keyword.control.exception"
+ ],
+ [
+  "source.vtx",
+  "try raises ConfigError { f()? } except { 0 }",
+  "except",
+  "keyword.control.exception"
+ ],
+ [
+  "source.vtx",
+  "let raised = tryParse(x)",
+  "tryParse",
+  "entity.name.function.call"
+ ],
+ [
+  "source.vtx",
+  "let raised = tryParse(x)",
+  "raised",
+  "!keyword.control.exception"
+ ],
+ [
   "source.vsmod",
   "// Native windows.\n/// The module's doc comment.\nname = \"window\"\nversion = \"0.1.0\"\nvertex = \"0.2\"\nlicense = \"MIT\"\n\ndeps {\n    http = \"*\"\n    [\"@acme/log\"] { path = \"../log\" }\n    json { tag = \"v1.0.0\"; features { \"preserveOrder\" }; defaultFeatures = false }\n    regex { from = \"gh:alice/regex\"; optional = true }\n}\n\nfeatures {\n    derive { \"serial_derive\" }\n}\ndefaultFeatures { \"derive\" }\n\nlinks { \"AppKit\"; \"Metal\" }\n\ntarget {\n    macos {\n        links { \"Cocoa\" }\n        deps { darwin = \"*\" }\n    }\n    [\"all(unix, not(macos))\"] { deps { x11 = \"*\" } }\n}\n\npatch {\n    json { git = \"https://github.com/acme/json\"; rev = \"abc123\" }\n}\n\nworkspace { members { \"a\"; \"b\" } }\n/* outer /* nested */ still a comment */\n",
   "// Native windows.",

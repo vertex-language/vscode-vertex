@@ -3,7 +3,7 @@
   "name": "vscode-vertex",
   "displayName": "Vertex Language Support",
   "description": "Syntax highlighting for Vertex .vs source files, vs.mod and vs.sum",
-  "version": "8.1.0",
+  "version": "8.2.0",
   "publisher": "vertex-language",
   "license": "MIT",
   "repository": {

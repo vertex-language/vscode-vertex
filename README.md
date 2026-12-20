@@ -2,7 +2,8 @@
 
 Syntax highlighting in VS Code for [Vertex](https://github.com/vertex-language/vertex):
 `.vs` source files, a module's `vs.mod` and `vs.sum`, and ` ```vertex ` / ` ```vs `
-code blocks in Markdown. Up to date with **Vertex 0.2.1**.
+code blocks in Markdown. Up to date with **Vertex 0.2.1** and the v2 errors (`raises`, `raise`, `try … except`)
+that follow it.
 
 ## Install
 
@@ -12,7 +13,7 @@ update it on its own, so reinstall after each release.
 ```bash
 npm ci
 npx @vscode/vsce package
-code --install-extension vscode-vertex-8.1.0.vsix
+code --install-extension vscode-vertex-8.2.0.vsix
 ```
 
 To see which version is installed: `code --list-extensions --show-versions | grep vertex`.
@@ -23,6 +24,7 @@ To see which version is installed: `code --list-extensions --show-versions | gre
 npm test                                         # checks test/cases.json
 node test/tokenize.js dump source.vtx file.vs    # each token and its scopes (source.vsmod, source.vssum)
 node test/tokenize.js invalid source.vtx **/*.vs # tokens scoped invalid.*
+node test/tokenize.js bare source.vtx **/*.vs    # words with no scope, most common first
 ```
 
 The `.vs` grammar follows `src/doc/reference/grammar.md` in the compiler repo, plus the
